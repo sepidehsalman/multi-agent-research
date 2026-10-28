@@ -21,6 +21,9 @@ def research(request: ResearchRequest):
         {
             "company_name": request.company_name,
             "research_plan": [],
+            "web_research": [],
+            "company_analysis": {},
+            "competitor_analysis": {},
         }
     )
 
